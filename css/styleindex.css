@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* header */
+
+.header {
+    text-align: center;
+    margin-bottom: 2px;
+}
+
+/* menu */
+
+.menu ul {
+    margin-left: 330px;
+}
+
+/* title */
+
+.title {
+    text-align: center;
+    color: #58c2b5;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* content 1 */
+
+.content-1-detail {
+    width: 100%;
+    margin-left: 0px;
+}
+
+.content-1-detail img {
+    width: 100%;
+    height: 250px;
+    margin-bottom: 25px;
+}
+
+
+/* content 2 */
+
+
+.content-2-left img {
+    width: 100%;
+    margin-left: 15px;
+    height: 320px;
+    margin-bottom: 20px;
+}
+
+.content-2-mid h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.content-2-mid p {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 26px;
+}
+
+.content-2-right {
+    text-align: center;
+    margin-top: 118px;
+    margin-left: -18px;
+}
+
+.content-2-right h4 {
+    color: orange;
+}
+
+.content-2-right p {
+    background-color: #58c2b5;
+    color: white;
+    padding: 10px;
+    width: 64%;
+    margin-left: 32px;
+}
+
+/* content 3 */
+
+.content-3-left img {
+    width: 100%;
+    margin-left: 15px;
+    height: 370px;
+}
+
+.content-3-mid h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.content-3-mid p {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 26px;
+}
+
+.content-3-right {
+    margin-left: 0px;
+    width: 23%;
+}
+
+.content-3-right h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.content-3-right button {
+    color: white;
+    background-color: orange;
+    padding: 12px;
+}
+
+/* footer */
+
+.footer {
+    text-align: center;
+    color: white;
+    background-color: #58c2b5;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+@media screen and (max-width: 767.98px) {
+    .menu {
+        width: 101%;
+    }
+
+    .title {
+        text-align: center;
+        color: #58c2b5;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        font-size: 55px;
+    }
+
+    .content-1-detail img {
+        width: 100%;
+        height: 405px;
+        margin-bottom: 25px;
+    }
+
+    .content-2-left img {
+        width: 96%;
+        margin-left: 15px;
+        height: 450px;
+        margin-bottom: 20px;
+    }
+
+    .content-2-mid p {
+        font-size: 22px;
+        text-align: justify;
+        line-height: 36px;
+        width: 95%;
+        margin-left: 14px;
+    }
+
+    .content-2-right {
+        text-align: center;
+        margin-top: 50px;
+        margin-left: -14px;
+    }
+
+    .content-2-right p {
+        background-color: #58c2b5;
+        color: white;
+        padding: 10px;
+        width: 50%;
+        margin-left: 196px;
+        margin-bottom: 30px;
+    }
+
+    .content-3-left img {
+        width: 96%;
+        margin-left: 15px;
+        height: 430px;
+        margin-bottom: 20px;
+    }
+
+    .content-3-mid p {
+        font-size: 22px;
+        text-align: justify;
+        line-height: 36px;
+        width: 95%;
+        margin-left: 14px;
+    }
+
+    .content-3-right h2 {
+        margin: 0;
+        margin-bottom: 20px;
+        width: 272%;
+        margin-left: -633px;
+    }
+
+    .content-3-right {
+        margin-left: 13px;
+        width: 96%;
+    }
+
+    .content-3-right button {
+        color: white;
+        background-color: orange;
+        padding: 15px;
+        padding-left: 30px;
+        padding-right: 30px;
+        font-size: 20px;
+    }
+
+}
